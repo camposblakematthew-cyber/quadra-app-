@@ -13,6 +13,3 @@ self.addEventListener("fetch", e => {
     })));
   }
 });
-
-const CACHE_NAME = "quadra-v1";
-
